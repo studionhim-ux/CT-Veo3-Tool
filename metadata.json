@@ -1,0 +1,5 @@
+{
+  "name": "VEO3 Script Tool",
+  "description": "An application to standardize multi-segment 8-second scripts, unify character/context descriptions, and preserve Vietnamese dialogue in quotes with speaker attribution.",
+  "requestFramePermissions": []
+}
